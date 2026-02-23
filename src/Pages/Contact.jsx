@@ -1,4 +1,4 @@
-import ContactForm from "../Components/CONTACT/COntactForm"
+import ContactForm from "../Components/CONTACT/ContactForm"
 import Contactfront from "../Components/CONTACT/Contactfront"
 import Location from "../Components/CONTACT/Location"
 
